@@ -1,5 +1,5 @@
 name: ChangelogRadar alerts
-description: Verified breaking changes, deprecations and pricing changes from official AI changelogs, posted to Slack, Discord, Teams or a webhook.
+description: Verified breaking changes, deprecations and price changes from official AI changelogs, sent to Slack, Discord or Teams.
 author: ChangelogRadar
 branding:
   icon: radio
